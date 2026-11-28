@@ -1,3 +1,10 @@
-<sub><b>Hi, I'm Aru 👋</b></sub><br>
-<sub>Computer science and engineering student at KBTU, Almaty.</sub><br>
-<sub>Telegram: <a href="https://t.me/coxxlongg">@coxxlongg</a></sub>
+<img align="right" width="230" src="https://raw.githubusercontent.com/coxxlongg/coxxlongg/main/cat.svg" alt="A cat saying hello">
+
+**Hi, I'm Aru 👋**
+
+I'm a 4th-year Computer Science and Engineering student at KBTU, Almaty.
+
+I'm interested in AI and its applications in automation, industrial AI, IoT,
+and electrical engineering in general.
+
+Telegram: [@coxxlongg](https://t.me/coxxlongg)
