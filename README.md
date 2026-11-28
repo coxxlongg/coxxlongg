@@ -1,4 +1,4 @@
-<img align="right" width="230" src="https://raw.githubusercontent.com/coxxlongg/coxxlongg/main/cat.svg" alt="A cat saying hello">
+<img align="right" width="230" src="https://raw.githubusercontent.com/coxxlongg/coxxlongg/main/cat.gif" alt="A cat in glasses typing on a laptop">
 
 **Hi, I'm Aru 👋**
 
