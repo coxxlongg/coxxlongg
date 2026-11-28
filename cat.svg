@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="285" height="210" viewBox="0 0 285 210" role="img" aria-label="A cat saying hello">
+  <style>
+    .tail { transform-origin: 168px 180px; animation: wag 1.8s ease-in-out infinite; }
+    .eye { transform-box: fill-box; transform-origin: center; animation: blink 4s infinite; }
+    .paw { transform-origin: 78px 150px; animation: wave 1.2s ease-in-out infinite; }
+    .bubble { animation: float 2.4s ease-in-out infinite; }
+    .line { stroke: #4a3b47; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+    @keyframes wag { 0%, 100% { transform: rotate(-9deg); } 50% { transform: rotate(14deg); } }
+    @keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.1); } }
+    @keyframes wave { 0%, 100% { transform: rotate(-12deg); } 50% { transform: rotate(14deg); } }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+  </style>
+
+  <g transform="translate(46 0)">
+  <!-- tail -->
+  <g class="tail">
+    <path d="M164 182 C 204 186, 214 152, 196 134" fill="none" stroke="#4a3b47" stroke-width="19" stroke-linecap="round"/>
+    <path d="M164 182 C 204 186, 214 152, 196 134" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <!-- body -->
+  <path class="line" fill="#fff" d="M82 128 C 66 156, 66 192, 84 198 L 160 198 C 178 192, 178 156, 162 128 Z"/>
+  <path class="line" fill="none" d="M108 198 v-18 M136 198 v-18"/>
+
+  <!-- waving paw -->
+  <g class="paw">
+    <path class="line" fill="#fff" d="M84 158 C 62 156, 46 138, 48 120 C 50 108, 66 108, 70 120 C 73 130, 80 138, 90 140"/>
+    <circle cx="59" cy="120" r="4.5" fill="#ff9ec0"/>
+  </g>
+
+  <!-- ears and head -->
+  <path class="line" fill="#fff" d="M70 76 L 70 28 L 104 50 Q 122 44 140 50 L 174 28 L 174 76 C 188 104, 168 140, 122 140 C 76 140, 56 104, 70 76 Z"/>
+  <path d="M78 43 L 78 60 L 91 52 Z M166 43 L 166 60 L 153 52 Z" fill="#ffc2d8"/>
+
+  <!-- bow -->
+  <g class="line" fill="#ff6fa5">
+    <path d="M155 52 C 164 36, 182 38, 178 54 C 182 68, 164 70, 155 56 Z"/>
+    <path d="M149 52 C 140 38, 124 42, 130 56 C 128 68, 142 68, 149 58 Z"/>
+    <circle cx="152" cy="55" r="7"/>
+  </g>
+
+  <!-- face -->
+  <ellipse class="eye" cx="100" cy="94" rx="6" ry="8.5" fill="#4a3b47"/>
+  <ellipse class="eye" cx="144" cy="94" rx="6" ry="8.5" fill="#4a3b47"/>
+  <circle cx="102" cy="91" r="2" fill="#fff"/>
+  <circle cx="146" cy="91" r="2" fill="#fff"/>
+  <ellipse cx="86" cy="110" rx="9" ry="5" fill="#ffc2d8"/>
+  <ellipse cx="158" cy="110" rx="9" ry="5" fill="#ffc2d8"/>
+  <path d="M117 106 h10 l-5 6 Z" fill="#ff6fa5"/>
+  <path class="line" fill="none" d="M110 117 q6 8 12 -2 q6 10 12 2"/>
+  <path class="line" fill="none" d="M76 100 L 52 95 M77 111 L 54 114 M168 100 L 192 95 M167 111 L 190 114"/>
+
+  </g>
+
+  <!-- speech bubble -->
+  <g class="bubble">
+    <path class="line" fill="#fff" d="M16 14 h66 a12 12 0 0 1 12 12 v12 a12 12 0 0 1 -12 12 h-18 l6 14 l-22 -14 h-32 a12 12 0 0 1 -12 -12 v-12 a12 12 0 0 1 12 -12 Z"/>
+    <text x="49" y="38" text-anchor="middle" font-family="Verdana, sans-serif" font-size="18" font-weight="bold" fill="#ff6fa5">hello!</text>
+  </g>
+</svg>
