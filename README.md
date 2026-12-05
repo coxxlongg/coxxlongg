@@ -1,6 +1,6 @@
 <img align="right" width="230" src="https://raw.githubusercontent.com/coxxlongg/coxxlongg/main/cat.gif" alt="A cat in glasses typing on a laptop">
 
-**Hi, I'm Aru 👋**
+**Hi, I'm Aru**
 
 I'm a 4th-year Computer Science and Engineering student at KBTU, Almaty.
 
